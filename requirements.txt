@@ -1,0 +1,24 @@
+# 카메라
+pyrealsense2>=2.55.0
+
+# 얼굴 검출
+insightface>=0.7.3
+onnxruntime-gpu>=1.17.0
+
+# AdaFace (PyTorch — ONNX 변환 시에만 필요)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 이미지 처리
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# 유틸리티
+PyYAML>=6.0
+scikit-learn>=1.3.0
+tqdm>=4.65.0
+
+# ONNX 변환/검증
+onnx>=1.15.0
+onnx-simplifier>=0.4.35

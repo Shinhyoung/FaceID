@@ -1,0 +1,35 @@
+# 카메라 설정
+camera:
+  width: 1280
+  height: 720
+  fps: 30
+  use_depth: true
+
+# 검출 설정
+detection:
+  model_path: "models/scrfd_10g_bnkps.onnx"
+  det_thresh: 0.5
+  det_size: [640, 640]
+  ctx_id: 0
+
+# 인식 설정
+recognition:
+  model_path: "models/adaface_ir101.onnx"
+  # 원본 AdaFace(GitHub, BGR) / CVLFace(HF, RGB) 중 사용 모델에 맞춰 설정
+  input_color: "BGR"   # 또는 "RGB"
+  similarity_threshold: 0.4
+  ctx_id: 0
+
+# DB 설정
+database:
+  db_path: "data/face_db.pkl"
+  registered_faces_dir: "registered_faces"
+  min_images_per_person: 3
+
+# 시각화 설정
+visualization:
+  font_path: "C:/Windows/Fonts/malgun.ttf"
+  font_size: 24
+  show_fps: true
+  show_depth: true
+  bbox_thickness: 2

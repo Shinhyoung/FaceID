@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# 개인정보 — 절대 커밋 금지
+registered_faces/**/*.jpg
+registered_faces/**/*.jpeg
+registered_faces/**/*.png
+registered_faces/**/*.bmp
+registered_faces/**/*.webp
+data/face_db.pkl
+data/*.pkl
+
+# 대용량 모델 (별도 다운로드/변환 절차 안내)
+models/*.onnx
+models/*.pt
+models/*.pth
+models/*.ckpt
+
+# 로그 / 임시
+*.log
+output*.mp4
+*.tmp
